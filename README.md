@@ -1,5 +1,4 @@
 ---
-glean_provenance: {"generation_id":"e76a6dca337f4d3ba9d24914427bbf25.1","generated_at":"2026-12-18T19:29:30Z","model":"Glean Assistant 570.180"}
 ---
 # Prisma Cloud Administrative Onboarding Automation
 
@@ -127,5 +126,3 @@ Each run produces two audit deliverables:
 * Never commit `.env` or sensitive `.xlsx` files containing internal employee details to version control.
 * Use least-privilege service accounts where possible.
 * Token lifecycles are handled automatically; the script refreshes authentication tokens prior to the 10-minute Prisma Cloud expiration window.
-
-*Co-authored with AI from Glean · gen:e76a6dca337f4d3ba9d24914427bbf25.1 · 2026-12-18T19:29:30Z*
